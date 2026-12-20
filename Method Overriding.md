@@ -30,4 +30,4 @@ for i in [obj_goldfish, obj_hammerhead]:
 ## OUTPUT
 
 ## RESULT
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
