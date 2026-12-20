@@ -28,6 +28,7 @@ for i in [obj_goldfish, obj_hammerhead]:
   ```
 
 ## OUTPUT
+<img width="676" height="90" alt="Screenshot 2026-12-20 165922" src="https://github.com/user-attachments/assets/e735a8c1-0813-4c10-a622-2fce2e1c6a79" />
 
 ## RESULT
 Thus,the given program is executed Successfully.
