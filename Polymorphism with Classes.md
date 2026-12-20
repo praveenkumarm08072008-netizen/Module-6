@@ -46,6 +46,7 @@ func(b)
 func(m)
 ```
 ## Output
+<img width="685" height="152" alt="Screenshot 2026-12-20 165958" src="https://github.com/user-attachments/assets/1f3b7e23-c929-48d9-aabd-37ad0784463e" />
 
 ## Result
 Thus,the given program is executed Successfully.
