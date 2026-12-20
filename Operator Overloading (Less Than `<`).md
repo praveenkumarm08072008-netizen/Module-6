@@ -40,6 +40,7 @@ print(ob1 < ob2)
 ```
 
 ## Output
+<img width="677" height="52" alt="Screenshot 2026-12-20 165936" src="https://github.com/user-attachments/assets/7d98cd36-6162-4cfb-8221-1576e844b401" />
 
 ## Result
 Thus,the given program  is executed Successfully.
