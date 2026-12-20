@@ -52,6 +52,8 @@ print("Area of Circle:", c.calculate_area())
  ```
 
 ## Output
+<img width="677" height="92" alt="Screenshot 2026-12-20 165837" src="https://github.com/user-attachments/assets/72e2dd8d-e120-4811-a9b1-92ff5e571ed5" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
